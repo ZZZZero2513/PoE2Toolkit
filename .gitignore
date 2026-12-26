@@ -1,0 +1,25 @@
+# Local state, credentials and diagnostics
+*.log
+*.log.*
+*.dat
+*.bak
+.env*
+settings.json
+*learned*
+*debug*.zip
+*report*.zip
+/_t/
+/docs/archive/
+
+# Build outputs and local tooling
+*.exe
+*.zip
+/rollback/
+/.build-*/
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
